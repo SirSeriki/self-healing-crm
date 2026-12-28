@@ -1,0 +1,11 @@
+# Days since the last enrichment.
+aging_after_days = 90
+stale_after_days = 180
+
+# Spending limits. One refresh = one row sent to Clay.
+max_refreshes_per_run = 50
+retry_after_days = 14      # wait this long before asking Clay about the same person again
+max_attempts = 3           # then stop and mark the record for a human
+
+# Fields a refresh may change. Anything not listed here is never written.
+refreshable = ["jobtitle", "company", "phone", "city", "country"]
